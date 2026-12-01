@@ -10,5 +10,3 @@
 ## Buenas prácticas
 
 Es importante no publicar contraseñas, claves privadas o tokens. También conviene asignar a cada colaborador únicamente los permisos que necesita y revisar los cambios antes de incorporarlos a la rama principal.
-
-**Nota sobre las evidencias:** no se han añadido capturas de una prueba real de permisos con colaboradores. La memoria explica cómo debe realizarse esa comprobación, pero no presenta como realizada una prueba de la que no se dispone de evidencia.
