@@ -2,8 +2,6 @@
 
 #### AUTOR: JUAN ÁNGEL MOLDOVAN POP
 
-Esta actividad reúne los archivos básicos para mejorar la seguridad y la organización de un repositorio GitHub.
-
 ## Archivos incluidos
 
 - [`.gitignore`](./Ejercicio_ACT_4/.gitignore): evita que se añadan al repositorio archivos temporales, dependencias locales y ficheros que pueden contener información sensible.
