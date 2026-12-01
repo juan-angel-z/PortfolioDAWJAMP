@@ -1,5 +1,7 @@
 # Actividad 4: Seguridad y accesibilidad en el control de versiones
 
+#### AUTOR: JUAN ÁNGEL MOLDOVAN POP
+
 Esta actividad reúne los archivos básicos para mejorar la seguridad y la organización de un repositorio GitHub.
 
 ## Archivos incluidos
