@@ -2,12 +2,6 @@
 
 Repositorio de actividades y diarios del ciclo de Desarrollo de Aplicaciones Web (DAW).
 
-El contenido está organizado por temas. Dentro de cada tema encontrarás:
-- `Ejercicios.md`: índice con enlaces a las actividades.
-- `Diarios.md`: índice con enlaces a los diarios de reflexión.
-- `Ejercicios/`: memorias, presentaciones, código y evidencias.
-- `Diarios/`: un diario independiente por actividad.
-
 ## Temas
 
 1. [Tema 1: GitHub y Markdown](./Tema_1_GitHub-y-Markdown/README.md)
