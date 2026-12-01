@@ -1,14 +1,6 @@
-# Servidor web Apache
-
-## Instalación, configuración y HTTPS en Ubuntu
-
-**Memoria**
-
-Noviembre de 2026
-
----
-
 # Servidor web Apache: instalación, configuración y HTTPS en Ubuntu
+
+#### AUTOR: JUAN ÁNGEL MOLDOVAN POP
 
 ## Resumen
 
