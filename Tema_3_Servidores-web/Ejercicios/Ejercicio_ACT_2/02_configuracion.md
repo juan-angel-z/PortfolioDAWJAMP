@@ -1,6 +1,8 @@
 # Apache: configuración de un sitio web con VirtualHost
 
-Este documento es la segunda parte de la memoria. Sigue los pasos 3, 4 y 5 del tutorial de Ubuntu *Install and configure Apache*: crear una página web, definir su VirtualHost y activarlo. La introducción general está en [01_introduccion.md](../Ejercicio_ACT_1/01_introduccion.md) y la parte de HTTPS en [03_https.md](../Ejercicio_ACT_3/03_https.md).
+#### AUTOR: JUAN ÁNGEL MOLDOVAN POP
+
+Este documento es la segunda parte. Sigue los pasos 3, 4 y 5 del tutorial de Ubuntu *Install and configure Apache*: crear una página web, definir su VirtualHost y activarlo. La introducción general está en [01_introduccion.md](../Ejercicio_ACT_1/01_introduccion.md) y la parte de HTTPS en [03_https.md](../Ejercicio_ACT_3/03_https.md).
 
 ## Índice
 
