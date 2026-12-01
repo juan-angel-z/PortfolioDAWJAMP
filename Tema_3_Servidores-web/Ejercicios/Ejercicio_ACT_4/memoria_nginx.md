@@ -1,12 +1,6 @@
 # Instalación y configuración de un servidor web Nginx en Ubuntu
 
-**Memoria de la práctica**
-
-**Autor:** Juan Ángel
-**Fecha:** noviembre de 2026
-**Entorno:** Ubuntu 24.04 en una máquina virtual (VirtualBox, equipo `DAWUBUNTU`), Nginx 1.24.0
-
----
+#### AUTOR: JUAN ÁNGEL MOLDOVAN POP
 
 ## Índice
 
