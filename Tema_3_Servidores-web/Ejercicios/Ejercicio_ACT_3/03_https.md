@@ -1,14 +1,6 @@
-# Implementación de HTTPS
-
-## Apache2 sobre Ubuntu con certificado SSL/TLS
-
-**Memoria**
-
-Noviembre de 2026
-
----
-
 # Implementación de HTTPS en Apache2 sobre Ubuntu
+
+#### AUTOR: JUAN ÁNGEL MOLDOVAN POP
 
 ## Resumen
 
