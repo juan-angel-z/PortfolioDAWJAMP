@@ -1,5 +1,7 @@
 # Iniciación a la virtualización: Ubuntu en VirtualBox y contenedores con Docker
 
+#### AUTOR: JUAN ÁNGEL MOLDOVAN POP
+
 ## Resumen
 
 Este informe documenta la instalación de un entorno de virtualización y contenedores. Se explica qué es la virtualización y en qué se diferencian una máquina virtual y un contenedor. Después se describe la instalación de Ubuntu 24.04 en VirtualBox y la instalación de Docker sobre él, incluyendo el error que apareció al instalar Docker Desktop desde `apt` y cómo se resolvió. Con Docker se despliegan dos contenedores: Nginx como servidor web y Tomcat como servidor de aplicaciones, que se comprueban con `docker ps` y desde el navegador. Por último se describen los requerimientos mínimos para implantar una aplicación web: estructura, hardware y software, red, configuración de los servidores, seguridad y mantenimiento. Las pruebas confirman que ambos servidores responden, con la particularidad de que Tomcat devuelve un error 404 en la raíz porque su imagen oficial no incluye aplicaciones.
