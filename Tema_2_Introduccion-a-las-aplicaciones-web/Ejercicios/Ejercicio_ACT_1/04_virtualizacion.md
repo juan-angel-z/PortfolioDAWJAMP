@@ -1,13 +1,3 @@
-# Iniciación a la virtualización
-
-## Ubuntu en VirtualBox y contenedores con Docker
-
-**Memoria**
-
-Noviembre de 2026
-
----
-
 # Iniciación a la virtualización: Ubuntu en VirtualBox y contenedores con Docker
 
 ## Resumen
