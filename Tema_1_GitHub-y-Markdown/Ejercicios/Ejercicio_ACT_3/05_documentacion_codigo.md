@@ -1,5 +1,7 @@
 # Generación automática de documentación de código
 
+#### AUTOR: JUAN ÁNGEL MOLDOVAN POP
+
 ## Resumen
 
 Esta memoria compara varias herramientas de generación de documentación (Javadoc, JSDoc, Sphinx, Doxygen, MkDocs y Swagger/OpenAPI) según su facilidad de uso, su integración con proyectos, sus formatos de salida, su comunidad y su curva de aprendizaje. Después se aplica Javadoc, la herramienta estándar de Java, a un programa de gestión de tareas: se añaden comentarios con el formato Javadoc a todas las clases y se genera la documentación en HTML. Además se obtiene la misma documentación en Markdown, mediante un doclet propio, y en PDF. Se explican los avisos que dio Javadoc, la estructura de la carpeta de entrega y una reflexión final sobre la experiencia.
