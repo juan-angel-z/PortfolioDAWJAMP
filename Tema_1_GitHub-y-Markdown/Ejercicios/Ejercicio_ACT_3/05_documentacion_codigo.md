@@ -2,12 +2,6 @@
 
 ## Comparativa de herramientas y aplicación práctica con Javadoc
 
-**Memoria**
-
-Noviembre de 2026
-
----
-
 # Generación automática de documentación de código
 
 ## Resumen
